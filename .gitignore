@@ -1,0 +1,17 @@
+node_modules/
+dist/
+# runtime data (projects, images, OAuth tokens) - never commit
+data/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+coverage/
+
+# desktop build outputs and caches
+.cache/
+release/
+tutorial/out/
+tutorial/demo/

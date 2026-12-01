@@ -1,0 +1,94 @@
+{
+  "name": "annota",
+  "productName": "Annota",
+  "version": "0.1.0",
+  "description": "Self-hosted image annotation tool: bounding boxes, polygons and classification, dataset versions with preprocessing and augmentation, model-assisted labeling, Google Drive team sync and an MCP server for AI agents.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "main": "electron/main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "annota": "server/index.js",
+    "annota-mcp": "mcp/server.js"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,green \"node --watch server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "mcp": "node mcp/server.js",
+    "test": "node --test \"test/*.test.js\"",
+    "desktop": "vite build && electron .",
+    "icon": "node scripts/make-icon.mjs",
+    "dist": "vite build && node scripts/dist.mjs"
+  },
+  "keywords": [
+    "annotation",
+    "labeling",
+    "computer-vision",
+    "yolo",
+    "coco",
+    "dataset",
+    "augmentation",
+    "mcp"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^4.22.3",
+    "multer": "^2.5.0",
+    "sharp": "^0.35.6",
+    "yauzl": "^3.4.0",
+    "yazl": "^3.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^10.1.0",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.4.6"
+  },
+  "author": "Annota contributors",
+  "build": {
+    "appId": "org.annota.desktop",
+    "productName": "Annota",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**",
+      "server/**",
+      "dist/**",
+      "build/icon.png",
+      "package.json",
+      "!server/**/__pycache__/**"
+    ],
+    "asarUnpack": [
+      "server/python/**",
+      "node_modules/sharp/**",
+      "node_modules/@img/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Annota",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "artifactName": "Annota-Setup-${version}.${ext}"
+    },
+    "electronVersion": "33.4.11",
+    "npmRebuild": false,
+    "nodeGypRebuild": false
+  }
+}
