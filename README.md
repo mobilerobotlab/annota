@@ -9,6 +9,8 @@
 > ⭐ **Like Annota? Please give it a star!** A star costs you one click, helps other people find the project
 > and keeps us motivated to add new features. Contributions are very welcome too: see
 > [Support and contribute](#-support-and-contribute).
+>
+> 🎬 **New here?** Watch the [video tutorials](#-video-tutorials) · ⬇️ [Download for Windows](https://github.com/mobilerobotlab/annota/releases/latest)
 
 A self-hosted image annotation tool for computer-vision datasets. It runs on your own computer, keeps every
 image and label on your own disk, and covers the whole loop from raw images to a training-ready dataset:
@@ -54,8 +56,18 @@ update or reinstall. To update, install the newer release over the old one. To r
 
 Auto-labeling with YOLO models is optional and needs Python 3.9+ with `pip install ultralytics`.
 
-Video tutorials (getting started, instance segmentation, image classification) can be recorded from
-the scripts in [`tutorial/`](tutorial/).
+Watch the [video tutorials](#-video-tutorials) to learn the tool in a few minutes.
+
+## 🎬 Video tutorials
+
+New to Annota? These step-by-step videos show how to use the tool (English voice-over, captions and chapters).
+All videos are in the [Annota Tutorials playlist](https://www.youtube.com/@mobilerobotlab/playlists) on the Mobile Robot Lab YouTube channel.
+
+| Getting started (10 min) | Instance segmentation (4 min) | Image classification (4 min) |
+|:---:|:---:|:---:|
+| [![Annota getting started tutorial](docs/images/tutorial-getting-started.jpg)](https://youtu.be/f2cpctX2p1k) | [![Annota instance segmentation tutorial](docs/images/tutorial-segmentation.jpg)](https://youtu.be/CVTsZAUAy4g) | [![Annota image classification tutorial](docs/images/tutorial-classification.jpg)](https://youtu.be/NmvyoTb3aFE) |
+| Install Annota, create a project, import images, draw boxes, review, auto-label with YOLO and export a dataset. | Draw and edit polygons, auto-label dozens of objects with AI and export in YOLO segmentation format. | Import class folders, tag photos with the keyboard, review, export and use multi-label classification. |
+| [▶ Watch on YouTube](https://youtu.be/f2cpctX2p1k) | [▶ Watch on YouTube](https://youtu.be/CVTsZAUAy4g) | [▶ Watch on YouTube](https://youtu.be/NmvyoTb3aFE) |
 
 ## Desktop app (Windows)
 
