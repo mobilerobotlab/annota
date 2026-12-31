@@ -1,7 +1,7 @@
 {
   "name": "annota",
   "productName": "Annota",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Self-hosted image annotation tool: bounding boxes, polygons and classification, dataset versions with preprocessing and augmentation, model-assisted labeling, Google Drive team sync and an MCP server for AI agents.",
   "license": "MIT",
   "type": "module",

@@ -5,6 +5,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-31
+
+First stable release, with a Windows installer (`Annota-Setup-1.0.0.exe`) on the GitHub Releases page.
+
 ### Changed
 
 - The application is now named Annota (package `annota`, commands `annota` and `annota-mcp`). The MCP server reads
@@ -25,10 +29,11 @@ and the project uses [Semantic Versioning](https://semver.org/).
 - Invalid version options, transform operations and unreachable inference endpoints caused 500 errors
 - Editor: boxes could not be drawn inside the selected box; double-click did not remove polygon vertices
 - Versions page layout overflowed with letterbox resize; Images search box kept stale text
+- `npm test` did not find the test files on Node 20
 
 ## [0.1.0] - 2026-12-15
 
-First release.
+First preview (not published as a release).
 
 ### Added
 

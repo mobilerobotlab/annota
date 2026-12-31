@@ -1,5 +1,15 @@
 # Annota
 
+[![Latest release](https://img.shields.io/github/v/release/mobilerobotlab/annota?label=download&color=2ea44f)](https://github.com/mobilerobotlab/annota/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mobilerobotlab/annota/total)](https://github.com/mobilerobotlab/annota/releases)
+[![CI](https://github.com/mobilerobotlab/annota/actions/workflows/ci.yml/badge.svg)](https://github.com/mobilerobotlab/annota/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/mobilerobotlab/annota?style=social)](https://github.com/mobilerobotlab/annota/stargazers)
+
+> ⭐ **Like Annota? Please give it a star!** A star costs you one click, helps other people find the project
+> and keeps us motivated to add new features. Contributions are very welcome too: see
+> [Support and contribute](#-support-and-contribute).
+
 A self-hosted image annotation tool for computer-vision datasets. It runs on your own computer, keeps every
 image and label on your own disk, and covers the whole loop from raw images to a training-ready dataset:
 
@@ -27,6 +37,26 @@ image and label on your own disk, and covers the whole loop from raw images to a
 Everything runs locally. Nothing leaves your computer unless you connect Google Drive or point the
 auto-labeler at an HTTP endpoint yourself.
 
+## Download and install (Windows)
+
+No programming tools are needed to use Annota on Windows.
+
+1. Open the [latest release](https://github.com/mobilerobotlab/annota/releases/latest) and download **`Annota-Setup-1.0.0.exe`**
+   (under *Assets*).
+2. Double-click the downloaded file. Windows may show *"Windows protected your PC"* because the installer is
+   not code-signed yet: click **More info**, then **Run anyway**.
+3. Follow the setup wizard (you can choose the install folder). It creates a desktop and Start menu shortcut.
+4. Start **Annota** from the shortcut. Create a project, drop in your images and start labeling.
+
+Requirements: Windows 10 or 11, 64-bit. Your projects are stored in `%APPDATA%\Annota\data` and are kept when you
+update or reinstall. To update, install the newer release over the old one. To remove Annota, use
+*Settings → Apps → Installed apps → Annota → Uninstall*.
+
+Auto-labeling with YOLO models is optional and needs Python 3.9+ with `pip install ultralytics`.
+
+Video tutorials (getting started, instance segmentation, image classification) can be recorded from
+the scripts in [`tutorial/`](tutorial/).
+
 ## Desktop app (Windows)
 
 The installer `Annota-Setup-<version>.exe` installs a desktop app that runs the server inside the
@@ -38,7 +68,7 @@ Build the installer yourself (Electron and electron-builder caches are kept in `
 
 ```bash
 npm install
-npm run dist          # release/Annota-Setup-0.1.0.exe
+npm run dist          # release/Annota-Setup-1.0.0.exe
 npm run desktop       # run the desktop app without installing
 ```
 
@@ -175,9 +205,28 @@ The suites start the real server on a random port with a temporary data director
 things, that rotated, cropped and resized pixels still line up with the transformed annotations, and they
 run a two-teammate Drive sync against an in-memory fake of the Drive API.
 
-## Contributing
+## ⭐ Support and contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Security issues: [SECURITY.md](SECURITY.md).
+If Annota saves you time, please **[give it a star on GitHub](https://github.com/mobilerobotlab/annota/stargazers)** (the ⭐ *Star* button at the
+top right of the repository page). Stars help other students, researchers and teams discover the project.
+
+Want to make Annota better? New features are very welcome, for example:
+
+- more export formats (for example YOLO OBB, Label Studio, CreateML) and import formats
+- new annotation tools (key points, brush masks, smart polygon with SAM)
+- video frame extraction and labeling
+- translations of the interface
+- builds for macOS and Linux
+
+How to contribute:
+
+1. **Star** ⭐ and **fork** the repository.
+2. Create a branch: `git checkout -b feat/my-feature`.
+3. Make your change, add a test, and run `npm test` and `npm run build`.
+4. Open a pull request that explains what you changed and why.
+
+Found a bug or have an idea? [Open an issue](https://github.com/mobilerobotlab/annota/issues/new). Details are in [CONTRIBUTING.md](CONTRIBUTING.md);
+security issues: [SECURITY.md](SECURITY.md).
 
 ## License
 
